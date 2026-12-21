@@ -1,0 +1,11 @@
+VIDEOShop IA — publicação do servidor
+
+Este pacote contém o SERVIDOR (não substitui o site Netlify atual).
+
+1. Crie um repositório privado no GitHub e envie o conteúdo desta pasta.
+2. No Render, crie um serviço Web usando esse repositório. O arquivo render.yaml e o Dockerfile configuram Python + FFmpeg.
+3. Defina VIDEOSHOP_ALLOWED_ORIGINS com https://lucent-liger-3cb09d.netlify.app
+4. Opcional: configure OPENAI_API_KEY no painel do serviço para narração neural. Não coloque a chave no HTML nem envie por mensagem.
+5. Após o deploy, abra https://SEU-SERVICO.onrender.com/api/health. Deve retornar JSON com ok=true e ffmpeg=true.
+
+IMPORTANTE: ainda falta configurar a interface Netlify para chamar a URL pública deste servidor. Não altere o site Netlify antes dessa conexão. O backend não garante leitura da Shopee; bloqueios da loja exigem integração oficial autorizada.

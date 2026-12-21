@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: videoshop-ia-api
+    runtime: docker
+    plan: starter
+    healthCheckPath: /api/health
+    envVars:
+      - key: VIDEOSHOP_ALLOWED_ORIGINS
+        value: https://lucent-liger-3cb09d.netlify.app
+      - key: OPENAI_API_KEY
+        sync: false
