@@ -2,7 +2,7 @@ services:
   - type: web
     name: videoshop-ia-api
     runtime: docker
-    plan: starter
+    plan: free
     healthCheckPath: /api/health
     envVars:
       - key: VIDEOSHOP_ALLOWED_ORIGINS
