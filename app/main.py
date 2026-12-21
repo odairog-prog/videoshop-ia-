@@ -118,6 +118,8 @@ def extract(payload: dict):
     for tag in soup.find_all(['img']):
         src=tag.get('data-src') or tag.get('data-lazy-src') or tag.get('data-original') or tag.get('src')
         add(src)
+    if any(x in title.lower() for x in ('shopee brasil','ofertas incr','mercado livre','amazon.com')):
+        title=''; desc=''; images=[]
     images=images[:20]
     store=marketplace(final.hostname)
     if not title and not images:
